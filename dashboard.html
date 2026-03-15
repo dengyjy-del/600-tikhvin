@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет объекта — Школа 600 мест, Тихвин</title>
+  <meta name="description" content="Личный кабинет цифрового паспорта объекта: школа на 600 мест в г. Тихвин.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">Ш</span>
+        <span>
+          <div style="font-size:13px;color:var(--muted);font-weight:600;">Цифровой паспорт объекта</div>
+          <div>Школа на 600 мест · Тихвин</div>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="#project">О проекте</a>
+        <a href="#docs">Документация</a>
+        <a href="#build">Строительство</a>
+        <a href="#materials">Материалы</a>
+        <a href="#ops">Эксплуатация</a>
+      </nav>
+      <a class="btn btn-sm" href="index.html">На главную</a>
+    </div>
+  </header>
+
+  <div class="subnav">
+    <div class="container">
+      <a href="#project">О проекте</a>
+      <a href="#docs">Документация</a>
+      <a href="#build">Строительство</a>
+      <a href="#materials">Материалы и оборудование</a>
+      <a href="#ops">Эксплуатация</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="dashboard-hero">
+      <div class="container dashboard-top">
+        <div class="card dashboard-copy">
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <span class="badge badge-green" id="role-badge">Роль: Заказчик</span>
+            <span class="badge badge-line">Школа на 600 мест · Тихвин</span>
+          </div>
+          <h1>Личный кабинет объекта</h1>
+          <p>
+            В закрытой части портала собраны паспорт объекта, график проектирования,
+            сметная документация, архитектурные материалы, BIM / взрыв-схема,
+            реестр разделов проекта и сведения по основным блокам объекта.
+          </p>
+          <div class="dashboard-tools">
+            <div class="search-shell" style="min-width:min(100%, 460px);flex:1;">
+              <span>🔎</span>
+              <input id="site-search" type="search" placeholder="Поиск по документам, разделам, материалам и оборудованию...">
+            </div>
+            <select id="role-switcher" class="select" style="max-width:240px;">
+              <option value="public">Публичный доступ</option>
+              <option value="customer">Заказчик</option>
+              <option value="contractor">Подрядчик</option>
+              <option value="operator">Эксплуатация</option>
+            </select>
+          </div>
+          <div class="status-grid">
+            <div class="status-card">
+              <div style="font-size:13px;color:var(--muted);">Проектирование ПД+РД</div>
+              <div style="margin-top:8px;font-size:26px;font-weight:800;" class="money">25,0&nbsp;млн&nbsp;₽</div>
+              <div style="margin-top:10px;color:var(--muted);font-size:14px;">по графику финансирования</div>
+            </div>
+            <div class="status-card">
+              <div style="font-size:13px;color:var(--muted);">Сводная смета строительства</div>
+              <div style="margin-top:8px;font-size:26px;font-weight:800;" class="money">1,669&nbsp;млрд&nbsp;₽</div>
+              <div style="margin-top:10px;color:var(--muted);font-size:14px;">по сметной документации СМ2.2</div>
+            </div>
+            <div class="status-card">
+              <div style="font-size:13px;color:var(--muted);">График проектирования</div>
+              <div style="margin-top:8px;font-size:18px;font-weight:800;">сентябрь — апрель</div>
+              <div style="margin-top:10px;color:var(--muted);font-size:14px;">изыскания, стадия П, BIM, экспертиза, РД</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card dashboard-visual">
+          <img class="hero-image" style="min-height:330px;height:330px;" src="assets/images/school-board.jpg" alt="Проект школы">
+          <div class="tabs dashboard-tabs" style="margin-top:14px;">
+            <a class="tab active" href="#project">Дашборд</a>
+            <a class="tab" href="#docs">Документация</a>
+            <a class="tab" href="#build">Строительство</a>
+            <a class="tab" href="#ops">Эксплуатация</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project" class="dashboard-section">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="о проекте показатели площадь участок стоимость паспорт">
+          <h3>О проекте</h3>
+          <p>
+            Объект: «Средняя общеобразовательная школа на 600 мест по адресу:
+            Ленинградская область, г. Тихвин, 1а микрорайон, 25». Исполнитель — ООО «БС 98 КОНСТРАКШН».
+          </p>
+          <div class="dashboard-grid-3" style="margin-top:16px;">
+            <div class="info-tile"><h4>600</h4><p>мест для школы</p></div>
+            <div class="info-tile"><h4>17 672 м²</h4><p>общая площадь</p></div>
+            <div class="info-tile"><h4>28 030 м²</h4><p>площадь земельного участка</p></div>
+            <div class="info-tile"><h4 class="money">25,0&nbsp;млн&nbsp;₽</h4><p>договор на ПД+РД</p></div>
+            <div class="info-tile"><h4 class="money">1,669&nbsp;млрд&nbsp;₽</h4><p>сметная стоимость строительства</p></div>
+            <div class="info-tile"><h4>13 + BIM</h4><p>разделов проектной документации</p></div>
+          </div>
+        </div>
+        <div class="card panel" data-search="видео паспорт сметы bim схема материалы">
+          <h3>Визуализация и материалы</h3>
+          <p>
+            В кабинете размещены архитектурные материалы, видео о школе,
+            паспорт объекта, график проектирования, сметная документация и BIM / взрыв-схема.
+          </p>
+          <div class="dashboard-grid-3 compact-grid" style="margin-top:18px;">
+            <a class="info-tile link-tile" href="assets/media/tikhvin-school-video.mp4" target="_blank" rel="noopener"><h4>Видео</h4><p>Открыть ролик о школе</p></a>
+            <a class="info-tile link-tile" href="assets/docs/passport-grafik-tikhvin.xlsx" target="_blank" rel="noopener"><h4>Паспорт</h4><p>Скачать XLSX</p></a>
+            <a class="info-tile link-tile" href="assets/docs/smeta-tikhvin-sm2-2.xlsx" target="_blank" rel="noopener"><h4>Сметы</h4><p>Скачать XLSX</p></a>
+            <a class="info-tile link-tile" href="assets/images/exploded-view.jpg" target="_blank" rel="noopener"><h4>BIM / схема</h4><p>Открыть изображение</p></a>
+            <a class="info-tile link-tile" href="project-files/index.html"><h4>Разделы проекта</h4><p>Открыть реестр</p></a>
+            <a class="info-tile link-tile" href="index.html#architecture"><h4>Галерея</h4><p>Смотреть материалы</p></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="docs" class="dashboard-section" data-role="customer contractor operator">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="документация паспорт смета график видео bim разделы проекта">
+          <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;">
+            <div>
+              <h3>Документация</h3>
+              <p>Основные материалы по объекту, подключенные к цифровому паспорту.</p>
+            </div>
+            <span class="badge badge-green">Закрытый раздел</span>
+          </div>
+          <div class="docs-tree" style="margin-top:16px;">
+            <div class="doc-item searchable" data-search="паспорт график объекта xlsx">
+              <div>
+                <div class="doc-title">Паспорт объекта и график проектирования</div>
+                <div class="meta">XLSX</div>
+              </div>
+              <div><span class="status-pill actual">Актуально</span></div>
+              <div class="meta">исходные данные по объекту</div>
+              <div><a class="btn btn-sm" href="assets/docs/passport-grafik-tikhvin.xlsx" target="_blank" rel="noopener">Скачать</a></div>
+            </div>
+            <div class="doc-item searchable" data-search="сметная документация см2.2 xlsx бюджет">
+              <div>
+                <div class="doc-title">Сметная документация СМ2.2</div>
+                <div class="meta">XLSX</div>
+              </div>
+              <div><span class="status-pill actual">Актуально</span></div>
+              <div class="meta">сводная стоимость строительства</div>
+              <div><a class="btn btn-sm" href="assets/docs/smeta-tikhvin-sm2-2.xlsx" target="_blank" rel="noopener">Скачать</a></div>
+            </div>
+            <div class="doc-item searchable" data-search="архитектурные решения ар pdf текстовая часть графическая часть">
+              <div>
+                <div class="doc-title">АР / Объёмно-планировочные и архитектурные решения</div>
+                <div class="meta">PDF</div>
+              </div>
+              <div><span class="status-pill actual">Актуально</span></div>
+              <div class="meta">текстовая и графическая часть раздела АР</div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a class="btn btn-sm" href="assets/docs/ar-volume.pdf" target="_blank" rel="noopener">Том АР</a>
+                <a class="btn btn-sm" href="assets/docs/ar-note.pdf" target="_blank" rel="noopener">Поясн. записка</a>
+              </div>
+            </div>
+            <div class="doc-item searchable" data-search="видео школа mp4">
+              <div>
+                <div class="doc-title">Видео о школе</div>
+                <div class="meta">MP4</div>
+              </div>
+              <div><span class="status-pill actual">Материал</span></div>
+              <div class="meta">презентационный ролик по объекту</div>
+              <div><a class="btn btn-sm" href="assets/media/tikhvin-school-video.mp4" target="_blank" rel="noopener">Открыть</a></div>
+            </div>
+            <div class="doc-item searchable" data-search="bim взрыв схема jpg">
+              <div>
+                <div class="doc-title">BIM / взрыв-схема объекта</div>
+                <div class="meta">JPG</div>
+              </div>
+              <div><span class="status-pill actual">Материал</span></div>
+              <div class="meta">структура объекта по уровням</div>
+              <div><a class="btn btn-sm" href="assets/images/exploded-view.jpg" target="_blank" rel="noopener">Открыть</a></div>
+            </div>
+            <div class="doc-item searchable" data-search="реестр разделов проекта 13 bim">
+              <div>
+                <div class="doc-title">Реестр разделов проектной документации</div>
+                <div class="meta">13 разделов + BIM</div>
+              </div>
+              <div><span class="status-pill private">Структура</span></div>
+              <div class="meta">состав проектной документации</div>
+              <div><a class="btn btn-sm" href="project-files/index.html">Открыть</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card panel" data-search="состав портала источники данных">
+          <h3>Состав портала</h3>
+          <div class="log-list" style="margin-top:16px;">
+            <div class="log-row searchable" data-search="паспорт график проектирования">
+              <strong>Паспорт объекта и график проектирования</strong>
+              <small>ТЭП, условия договора, характеристики объекта и график выполнения работ.</small>
+            </div>
+            <div class="log-row searchable" data-search="сметная документация см2.2">
+              <strong>Сметная документация СМ2.2</strong>
+              <small>Объектные и локальные сметы для укрупнённого бюджета строительства.</small>
+            </div>
+            <div class="log-row searchable" data-search="видео архитектурные материалы">
+              <strong>Видео и архитектурные материалы</strong>
+              <small>Ролик о школе, общий планшет проекта и визуализации ключевых зон.</small>
+            </div>
+            <div class="log-row searchable" data-search="bim схема разделы проекта">
+              <strong>BIM / взрыв-схема и реестр разделов</strong>
+              <small>Структура объекта по уровням и полный перечень разделов проектной документации.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="build" class="dashboard-section" data-role="customer contractor">
+      <div class="container grid">
+        <div class="card panel" data-search="график реализации стадия п рабочая документация экспертиза bim">
+          <h3>График реализации</h3>
+          <div class="gantt" style="margin-top:18px;">
+            <div class="gantt-row"><div>Изыскания и ТУ</div><div class="gantt-track"><span class="gantt-bar" style="left:0;width:24%"></span></div></div>
+            <div class="gantt-row"><div>Стадия П</div><div class="gantt-track"><span class="gantt-bar" style="left:18%;width:34%"></span></div></div>
+            <div class="gantt-row"><div>Сметы и BIM</div><div class="gantt-track"><span class="gantt-bar" style="left:46%;width:20%"></span></div></div>
+            <div class="gantt-row"><div>Экспертиза</div><div class="gantt-track"><span class="gantt-bar" style="left:58%;width:18%"></span></div></div>
+            <div class="gantt-row"><div>Рабочая документация</div><div class="gantt-track"><span class="gantt-bar" style="left:74%;width:22%"></span></div></div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid-2">
+          <div class="card panel" data-search="укрупнённый бюджет смета стоимость строительства">
+            <h3>Укрупнённый бюджет</h3>
+            <div class="budget-grid" style="margin-top:18px;">
+              <div class="budget-card searchable" data-search="демонтаж подготовка"><div class="meta">Демонтаж и подготовка</div><strong class="money">1,4&nbsp;млн&nbsp;₽</strong></div>
+              <div class="budget-card searchable" data-search="вынос существующих сетей"><div class="meta">Вынос сетей</div><strong class="money">42,1&nbsp;млн&nbsp;₽</strong></div>
+              <div class="budget-card searchable" data-search="основное здание"><div class="meta">Основное здание</div><strong class="money">1&nbsp;537,7&nbsp;млн&nbsp;₽</strong></div>
+              <div class="budget-card searchable" data-search="наружные инженерные сети"><div class="meta">Наружные сети</div><strong class="money">54,6&nbsp;млн&nbsp;₽</strong></div>
+              <div class="budget-card searchable" data-search="пусконаладка"><div class="meta">Пусконаладка</div><strong class="money">15,4&nbsp;млн&nbsp;₽</strong></div>
+              <div class="budget-card searchable" data-search="прочие затраты"><div class="meta">Прочие затраты</div><strong class="money">7,1&nbsp;млн&nbsp;₽</strong></div>
+            </div>
+            <p style="margin-top:14px;">Совокупно по сметной документации: <strong class="money">1&nbsp;668&nbsp;528&nbsp;700&nbsp;₽</strong>.</p>
+          </div>
+          <div class="card panel" data-search="фотохроника галерея проект школа">
+            <h3>Галерея проекта</h3>
+            <div class="photo-feed" style="margin-top:16px;">
+              <article class="photo-card searchable" data-search="главный вход школа">
+                <img src="assets/images/school-hero.jpg" alt="Главный вход">
+                <div class="caption"><strong>Главный вход</strong><small>Архитектурная визуализация входной группы</small></div>
+              </article>
+              <article class="photo-card searchable" data-search="общий планшет проекта">
+                <img src="assets/images/school-board.jpg" alt="Общий планшет">
+                <div class="caption"><strong>Общий планшет проекта</strong><small>Сводная подача по архитектурным решениям</small></div>
+              </article>
+              <article class="photo-card searchable" data-search="кадры проекта видео">
+                <img src="assets/images/video-montage.jpg" alt="Кадры проекта">
+                <div class="caption"><strong>Кадры проекта</strong><small>Фрагменты видеоматериалов о школе</small></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="materials" class="dashboard-section">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="материалы фасад окна витражи кровля отделка ар пз">
+          <h3>Материалы</h3>
+          <p>Основные архитектурные и отделочные решения приведены по разделу АР и пояснительной записке к архитектурным решениям.</p>
+          <div class="material-grid" style="margin-top:16px;">
+            <article class="material-card searchable" data-search="фасад железобетонные панели керамогранит металлокассеты">
+              <h4>Фасад</h4>
+              <ul>
+                <li>Основные фасады — трёхслойные железобетонные панели</li>
+                <li>Цвета фасадов: белый марципан RAL 090 90 95 и бледно-оливковый RAL 095 80 20</li>
+                <li>Цоколь — железобетонные панели / керамогранит, серый брикет RAL 000 35 00</li>
+                <li>Входные группы и лестничные клетки — НВФ с облицовкой металлокассетами RAL 140 50 10</li>
+              </ul>
+            </article>
+            <article class="material-card searchable" data-search="окна витражи стеклопакет двери алюминий">
+              <h4>Окна и витражи</h4>
+              <ul>
+                <li>Наружные оконные заполнения ОК-1–ОК-5</li>
+                <li>Наружные витражи ВВ-1–ВВ-15, внутренние витражи ВВ-1–ВВ-4</li>
+                <li>Для светопрозрачных конструкций предусмотрены двухкамерные стеклопакеты</li>
+                <li>Наружные двери, переплёты витражей и металлические элементы — RAL 8019</li>
+              </ul>
+            </article>
+            <article class="material-card searchable" data-search="кровля отделка полы линолеум штукатурка перегородки кнауф">
+              <h4>Внутренняя отделка и покрытия</h4>
+              <ul>
+                <li>Ведомости отделки стен разработаны для подвала, 1, 2 и 3 этажей</li>
+                <li>Полы: линолеум по стяжке с утеплением минераловатными плитами</li>
+                <li>Перегородки: металлический каркас КНАУФ с ГКЛ и минераловатным заполнением</li>
+                <li>Кровля и примыкания проработаны отдельными узлами и планами в разделе АР</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        <div class="card panel" data-search="ключевые архитектурные решения стены панели перегородки узлы">
+          <h3>Ключевые решения</h3>
+          <p>Сводка по основным позициям, которые уже отражены в архитектурной документации и используются как опорные материалы портала.</p>
+          <div class="table-wrap">
+            <table class="table" style="margin-top:12px;">
+              <thead>
+                <tr><th>Элемент</th><th>Решение</th><th>Примечание</th></tr>
+              </thead>
+              <tbody>
+                <tr class="searchable" data-search="наружные стены трехслойные панели">
+                  <td>Наружные стены</td><td>Трёхслойные сборные железобетонные панели</td><td>Основной фасадный объём школы</td>
+                </tr>
+                <tr class="searchable" data-search="перегородки кнауф минераловатные плиты">
+                  <td>Перегородки</td><td>Каркас КНАУФ ПН/ПС 50 + ГКЛ + минвата 50 мм</td><td>Внутренние перегородки помещений</td>
+                </tr>
+                <tr class="searchable" data-search="окна витражи стеклопакет">
+                  <td>Окна и витражи</td><td>ОК-1–ОК-14, ВВ-1–ВВ-15</td><td>Наружные и внутренние светопрозрачные конструкции</td>
+                </tr>
+                <tr class="searchable" data-search="кровля ограждения узлы">
+                  <td>Кровля</td><td>План кровли, узлы примыканий и ограждения</td><td>Раздел АР, листы 27–28</td>
+                </tr>
+                <tr class="searchable" data-search="отделка стен потолки полы">
+                  <td>Отделка</td><td>Ведомости отделки стен, потолков и покрытий полов</td><td>Разработаны по этажам и функциональным зонам</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;">
+            <a class="btn btn-sm" href="assets/docs/ar-volume.pdf" target="_blank" rel="noopener">Открыть том АР</a>
+            <a class="btn btn-sm" href="assets/docs/ar-note.pdf" target="_blank" rel="noopener">Открыть пояснительную записку</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    
+    <section id="ops" class="dashboard-section" data-role="customer operator">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="эксплуатация инструкции регламенты исполнительная документация паспорта систем">
+          <h3>Эксплуатация</h3>
+          <p>Раздел эксплуатации структурирует документы, которые используются для сопровождения объекта: исполнительные материалы, паспорта систем, гарантийные документы и регламенты технического обслуживания.</p>
+          <div class="dashboard-grid-3" style="margin-top:16px;">
+            <div class="info-tile searchable" data-search="исполнительная документация"><h4>Исполнительная документация</h4><p>Акты, схемы, ведомости и подтверждающие материалы по объекту.</p></div>
+            <div class="info-tile searchable" data-search="паспорта систем"><h4>Паспорта систем</h4><p>Инженерные системы, светопрозрачные конструкции, отделочные решения и их паспорта.</p></div>
+            <div class="info-tile searchable" data-search="регламенты то"><h4>Регламенты ТО</h4><p>Структура планового обслуживания инженерных систем и оборудования.</p></div>
+            <div class="info-tile searchable" data-search="гарантии архив"><h4>Гарантийный архив</h4><p>Документы по гарантийным обязательствам и условиям сопровождения.</p></div>
+            <div class="info-tile searchable" data-search="материалы для замены и ремонта"><h4>Материалы и замены</h4><p>Подборка отделочных и конструктивных позиций для замены и ремонта.</p></div>
+            <div class="info-tile searchable" data-search="база объекта"><h4>База объекта</h4><p>Единая цифровая среда для хранения опорных материалов по зданию.</p></div>
+          </div>
+        </div>
+        <div class="card panel" data-search="состав раздела эксплуатации">
+          <h3>Состав раздела</h3>
+          <div class="table-wrap">
+            <table class="table" style="margin-top:12px;">
+              <thead>
+                <tr><th>Блок</th><th>Содержание</th><th>Назначение</th></tr>
+              </thead>
+              <tbody>
+                <tr class="searchable" data-search="исполнительные схемы акты">
+                  <td>Исполнительные материалы</td><td>Акты, схемы, ведомости, подтверждающие документы</td><td>Подтверждение выполненных решений</td>
+                </tr>
+                <tr class="searchable" data-search="паспорта систем и оборудования">
+                  <td>Паспорта систем</td><td>Окна, витражи, двери, инженерные и отделочные позиции</td><td>Идентификация и сопровождение элементов объекта</td>
+                </tr>
+                <tr class="searchable" data-search="гарантийные документы">
+                  <td>Гарантийные документы</td><td>Сроки гарантии, условия обслуживания, сопроводительные материалы</td><td>Контроль гарантийных обязательств</td>
+                </tr>
+                <tr class="searchable" data-search="регламенты технического обслуживания">
+                  <td>Регламенты ТО</td><td>Периодичность осмотров и порядок обслуживания систем</td><td>Эксплуатационное сопровождение объекта</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contacts" class="dashboard-section" style="padding-bottom:70px;">
+      <div class="container dashboard-grid-2">
+        <div class="card panel" data-search="карточка объекта исполнитель адрес материалы портала">
+          <h3>Карточка объекта</h3>
+          <div class="object-list object-list-large" style="margin-top:16px;">
+            <div class="object-row"><strong>Исполнитель</strong><span>ООО «БС 98 КОНСТРАКШН»</span></div>
+            <div class="object-row"><strong>Объект</strong><span>Школа на 600 мест</span></div>
+            <div class="object-row"><strong>Адрес</strong><span>Ленинградская область, г. Тихвин, 1а микрорайон, 25</span></div>
+            <div class="object-row"><strong>Архив сайта</strong><span>паспорт, сметы, видео, BIM-схема, архитектурные материалы</span></div>
+          </div>
+        </div>
+        <div class="card panel">
+          <h3>Обратная связь</h3>
+          <div class="form-grid" style="margin-top:16px;">
+            <input class="input" type="text" placeholder="Ваше имя">
+            <input class="input" type="email" placeholder="Email или телефон">
+            <input class="input" type="text" placeholder="Организация">
+            <select class="select"><option>Тема обращения</option><option>Документация</option><option>Строительство</option><option>Эксплуатация</option></select>
+            <textarea class="textarea" style="grid-column:1/-1" placeholder="Сообщение"></textarea>
+          </div>
+          <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;">
+            <button class="btn btn-primary">Отправить</button>
+            <a class="btn btn-secondary" href="index.html#architecture">Открыть портал</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>
